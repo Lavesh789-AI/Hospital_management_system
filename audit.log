@@ -1,0 +1,11 @@
+2025-12-11 18:07:06 - Loaded patient records from CSV
+2025-12-11 18:07:06 - Backup file missing.
+2025-12-11 18:07:06 - System initialized.
+2025-12-11 18:07:06 - Appointment scheduled: ('2025-01-10', '09:00', 'Dr. Rathi', 101)
+2025-12-11 18:07:06 - Appointment scheduled: ('2025-01-10', '10:00', 'Dr. Hood', 102)
+2025-12-11 18:07:06 - Appointment canceled for ID 101
+2025-12-11 18:07:06 - Backup created successfully.
+2025-12-11 18:07:06 - Generated treatment report.
+2025-12-11 18:07:06 - Rollback initiated.
+2025-12-11 18:07:06 - Rollback (skipped): cannot auto-restore appointment for 101
+2025-12-11 18:07:06 - Rollback completed.

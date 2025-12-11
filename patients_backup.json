@@ -1,0 +1,31 @@
+{
+    "101": {
+        "name": "Lavesh",
+        "diagnosis": "Diabetes",
+        "medications": [
+            "Metformin",
+            "Insulin"
+        ]
+    },
+    "102": {
+        "name": "Harsh",
+        "diagnosis": "Hypertension",
+        "medications": [
+            "Lisinopril"
+        ]
+    },
+    "103": {
+        "name": "Om",
+        "diagnosis": "Asthma",
+        "medications": [
+            "Albuterol"
+        ]
+    },
+    "104": {
+        "name": "Harshit",
+        "diagnosis": "Anxiety",
+        "medications": [
+            "Sertraline"
+        ]
+    }
+}
